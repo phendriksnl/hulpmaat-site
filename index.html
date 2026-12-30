@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="nl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Een vertrouwde helper tijdelijk toegang geven tot je terminal via SSH en ZeroTier.">
+<title>Hulpmaat · Samen aan je server werken</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:4vw;color:#102f30;background:#fbf8ef;font:1.08rem/1.58 system-ui}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+strong{font-size:1.5rem;letter-spacing:-.05em}strong:before{content:">_";background:#163b39;color:#b9ef99;border-radius:12px;padding:.2em .4em;margin-right:.45em;font: bold 1.2rem monospace}
+small{font: .85rem monospace}main,ol{display:grid;grid-template-columns:1.15fr 1fr;gap:4vw;align-items:center;margin:9vh 0}
+h1{font-size:clamp(3rem,6.2vw,5.6rem);letter-spacing:-.075em;line-height:1;margin:0}em{color:#147161;font-style:normal}
+aside{border-radius:1.3rem;background:#123835;color:white;padding:2rem;font:1rem/1.8 monospace;box-shadow:8px 8px #bde8a1}b{color:#c6ffa4}
+ol{grid-template-columns:repeat(3,1fr);align-items:start;counter-reset:step;list-style:none;padding:0}
+li,footer{border-top:1px solid #9fb3ab;padding-top:1em}li:before{counter-increment:step;content:"0" counter(step);font:1rem monospace;color:#147161}
+h2{font-size:1.35rem;margin:.5em 0}footer{font-size:.92rem}a{color:inherit}@media(max-width:740px){main,ol{grid-template-columns:1fr;margin:3rem 0}body{padding:7vw}aside{padding:1.3rem}}
+</style>
+<header><strong>Hulpmaat</strong><small>In ontwikkeling · Linux &amp; Windows</small></header>
+<main>
+<div><h1>Even samen<br>aan je <em>server.</em></h1>
+<p>Je kent iemand die je kan helpen. Met Hulpmaat geef je die persoon tijdelijk toegang tot je terminal. Jij bepaalt wanneer de sessie begint en eindigt.</p></div>
+<aside aria-label="Voorbeeld van een sessie">
+<small>VOORBEELD / TERMINAL</small>
+<p>› Sleutel gecontroleerd<br>› Toestemming gegeven<br>› Verbonden via ZeroTier</p>
+<b>● Hulp actief</b><br>Druk op Enter om te stoppen.
+</aside>
+</main>
+<ol>
+<li><h2>Controleer je helper</h2>Vergelijk de vingerafdruk van de SSH-sleutel telefonisch met iemand die je vertrouwt. Start alleen een bestand waarvan je de herkomst kent.</li>
+<li><h2>Kies de duur</h2>Geef toestemming voor een uur of tot het uitloggen. Je helper kan met jouw gebruikersrechten bestanden lezen, aanpassen en programma’s starten.</li>
+<li><h2>Sluit de sessie</h2>Druk op Enter om de verbinding te verbreken. Controleer samen wat er is gewijzigd. Wijzigingen en gestarte achtergrondtaken kunnen blijven bestaan.</li>
+</ol>
+<footer>Besloten proefversie · Geen openbare downloads<a href="https://docs.zerotier.com/">Over ZeroTier ↗</a></footer>
+</html>
